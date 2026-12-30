@@ -6,6 +6,6 @@ joblib==1.6.0
 matplotlib>=3.8   # สำหรับ evaluate.py/evaluate_independent.py::plot_true_vs_predicted
 
 # Streamlit live dashboard (app/Home.py, app/pages/)
-streamlit>=1.51
+streamlit>=1.69
 plotly>=5.20
-streamlit-autorefresh==1.69
+streamlit-autorefresh>=1.0.1
